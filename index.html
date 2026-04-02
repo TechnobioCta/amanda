@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DeepSpace</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="loader">DeepSpace Loading...</div>
+
+<canvas id="bg"></canvas>
+<div class="stars"></div>
+
+<nav class="menu">
+<ul>
+<li onclick="scrollToSection('inicio')">Início</li>
+<li onclick="scrollToSection('telescopios')">Telescópios</li>
+<li onclick="scrollToSection('exploracao')">Exploração</li>
+<li onclick="scrollToSection('computadores')">Computadores</li>
+<li onclick="scrollToSection('avancos')">Avanços</li>
+<li onclick="scrollToSection('futuro')">Futuro</li>
+</ul>
+</nav>
+
+<section id="inicio" class="hero">
+<div class="hero-content parallax">
+<h1>DeepSpace</h1>
+<p>Explorando o universo através da tecnologia</p>
+</div>
+</section>
+
+<section id="telescopios" class="section bg1">
+<div class="card parallax reveal">
+<h2>Telescópios Modernos</h2>
+<p>Observando o universo com precisão extrema.</p>
+</div>
+</section>
+
+<section id="exploracao" class="section bg2">
+<div class="card parallax reveal">
+<h2>Exploração Espacial</h2>
+<p>Expandindo os limites da humanidade.</p>
+</div>
+</section>
+
+<section id="computadores" class="section bg3">
+<div class="card parallax reveal">
+<h2>IA e Computação</h2>
+<p>Decifrando o cosmos com algoritmos.</p>
+</div>
+</section>
+
+<section id="avancos" class="section bg1">
+<div class="card parallax reveal">
+<h2>Avanços Tecnológicos</h2>
+<p>O futuro está sendo construído agora.</p>
+</div>
+</section>
+
+<section id="futuro" class="section bg2">
+<div class="card parallax reveal">
+<h2>O Futuro</h2>
+<p>O universo é só o começo.</p>
+</div>
+</section>
+
+<footer>
+© 2026 DeepSpace
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
